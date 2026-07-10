@@ -11,3 +11,7 @@ function generarTablas() {
     }
     contenedor.innerHTML = contenidoTabla;
 }
+
+function saludar() {
+    alert("Bienvenido al Sistema")
+}
